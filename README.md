@@ -84,8 +84,7 @@ Add project cards with images
 👤 Author
 
 Abdul Rehman
-Class 11 Student | Beginner Web Developer
-Learning HTML, CSS, and website hosting through GitHub Pages.
+| Beginner Web Developer HTML, CSS, JavaScript, and Python website hosting through GitHub Pages.
 
 
 ---
